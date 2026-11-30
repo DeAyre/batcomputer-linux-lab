@@ -24,7 +24,9 @@ I'm working toward a career in network engineering, so I'm using this lab to bui
 | [04](docs/lesson-04-case-files.md) | File management and log analysis: case files | ✅ Done |
 | [05](docs/lesson-05-clearance-levels.md) | File permissions and ACLs: clearance levels | ✅ Done |
 | [06](docs/lesson-06-watching-the-batcave.md) | Process management: services, signals, and timers | ✅ Done |
-| 07 | System monitoring and logging | 🔜 Up next |
+| 7 | [The Comms Network](docs/lesson-07-comms-network.md) | Networking, UFW firewall, SSH key-only hardening | ✅ Done |
+| 8 | The Surveillance Grid | System monitoring & logging | 🔜 Up next |
+| 9 | The Vault | Disk management | ⬜ Planned |
 
 
 ## Whats in the Lab so Far
@@ -44,7 +46,7 @@ I'm working toward a career in network engineering, so I'm using this lab to bui
 - **A hardened unit file:** restricting what the service can touch (network, kernel, home folders, privileges) took its `systemd-analyze security` score from 8.3 EXPOSED to 1.1 OK
 - **Scheduled automation:** a systemd timer runs the report every two minutes, compared against an equivalent cron job
 - **Process control practice:** job control, signals (`SIGTERM`, `SIGKILL`, `SIGSTOP`, `SIGCONT`), a `trap` demo, and priority with `nice` and `renice`
-
+- **Comms Network (Lesson 7):** Mapped the VM's network, troubleshot it layer by layer (gateway → internet → DNS), set up a default-deny UFW firewall with logging, and hardened SSH to key-only login. `net-report.sh` rolls the checks into one report.
 
 
 ## Skills Demostrated
@@ -66,6 +68,10 @@ I'm working toward a career in network engineering, so I'm using this lab to bui
 - Service management and log reading (`systemctl`, `journalctl`)
 - Least-privilege service accounts with ACLs
 - Job scheduling with systemd timers and cron
+- Network inspection and layered troubleshooting (`ip`, `ss`, `resolvectl`, `ping`)
+- Host firewall configuration with UFW, including log analysis
+- Telling a firewall drop (timeout) from a closed port (connection refused)
+- SSH hardening: key-only auth, no root login, drop-in config, verified with `sshd -T`
 
 
 ## Credits
