@@ -24,9 +24,9 @@ I'm working toward a career in network engineering, so I'm using this lab to bui
 | [04](docs/lesson-04-case-files.md) | File management and log analysis: case files | ✅ Done |
 | [05](docs/lesson-05-clearance-levels.md) | File permissions and ACLs: clearance levels | ✅ Done |
 | [06](docs/lesson-06-watching-the-batcave.md) | Process management: services, signals, and timers | ✅ Done |
-| 7 | [The Comms Network](docs/lesson-07-comms-network.md) | Networking, UFW firewall, SSH key-only hardening | ✅ Done |
-| 8 | The Surveillance Grid | System monitoring & logging | 🔜 Up next |
-| 9 | The Vault | Disk management | ⬜ Planned |
+| [07](docs/lesson-07-comms-network.md) | Networking and SSH: UFW firewall, layer-by-layer troubleshooting, key-only hardening | ✅ Done |
+| 08 | System monitoring and logging: the Surveillance Grid | 🔜 Up next |
+| 09 | Disk management: the Vault | ⬜ Planned |
 
 
 ## Whats in the Lab so Far
