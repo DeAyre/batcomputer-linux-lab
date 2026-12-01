@@ -25,8 +25,8 @@ I'm working toward a career in network engineering, so I'm using this lab to bui
 | [05](docs/lesson-05-clearance-levels.md) | File permissions and ACLs: clearance levels | ✅ Done |
 | [06](docs/lesson-06-watching-the-batcave.md) | Process management: services, signals, and timers | ✅ Done |
 | [07](docs/lesson-07-comms-network.md) | Networking and SSH: UFW firewall, layer-by-layer troubleshooting, key-only hardening | ✅ Done |
-| 08 | System monitoring and logging: the Surveillance Grid | 🔜 Up next |
-| 09 | Disk management: the Vault | ⬜ Planned |
+| [08](docs/lesson-08-surveillance-grid.md) | System monitoring and logging: health checks, journal search, log rotation, alert thresholds | ✅ Done |
+
 
 
 ## Whats in the Lab so Far
@@ -47,6 +47,7 @@ I'm working toward a career in network engineering, so I'm using this lab to bui
 - **Scheduled automation:** a systemd timer runs the report every two minutes, compared against an equivalent cron job
 - **Process control practice:** job control, signals (`SIGTERM`, `SIGKILL`, `SIGSTOP`, `SIGCONT`), a `trap` demo, and priority with `nice` and `renice`
 - **Comms Network (Lesson 7):** Mapped the VM's network, troubleshot it layer by layer (gateway → internet → DNS), set up a default-deny UFW firewall with logging, and hardened SSH to key-only login. `net-report.sh` rolls the checks into one report.
+- **Surveillance Grid (Lesson 8):** Health checks, journal filtering, a logrotate policy for the Batcave logs, and `watch-report.sh`, which flags high load, memory, disk, and failed services.
 
 
 ## Skills Demostrated
@@ -72,7 +73,9 @@ I'm working toward a career in network engineering, so I'm using this lab to bui
 - Host firewall configuration with UFW, including log analysis
 - Telling a firewall drop (timeout) from a closed port (connection refused)
 - SSH hardening: key-only auth, no root login, drop-in config, verified with `sshd -T`
-
+- System monitoring (`htop`, `iostat`, `vmstat`) and reading load average against core count
+- Log analysis with `journalctl` and log rotation with `logrotate`
+- Scripted health checks with warning thresholds
 
 ## Credits
 
